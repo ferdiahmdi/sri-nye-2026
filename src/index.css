@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-black: #0f0f0f;
+  --color-brand-green: #2e5c48;
+  --color-brand-greenLight: #4ade80;
+  --color-brand-yellow: #f2e665;
+  --color-brand-yellowLight: #fef08a;
+}
+
+body {
+  @apply bg-brand-black text-white;
+}

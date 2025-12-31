@@ -1,0 +1,92 @@
+{
+  "participants": [
+    {
+      "id": 1,
+      "name": "Barron",
+      "gift": "Bola Padel",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 2,
+      "name": "Satria",
+      "gift": "Topeng spiderman & kaos custom",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 3,
+      "name": "Titit",
+      "gift": "helm ojol",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 4,
+      "name": "Dhifan",
+      "gift": "fleshlight",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 5,
+      "name": "Dape",
+      "gift": "Baju",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 6,
+      "name": "Azka",
+      "gift": "indomie 1 dus",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 7,
+      "name": "Dhani",
+      "gift": "Obat pembesar kontol",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 8,
+      "name": "Arkan",
+      "gift": "sendal",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 9,
+      "name": "Abang",
+      "gift": "Mainan artefak dan penggulung kabel",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 10,
+      "name": "Arya",
+      "gift": "Kondom & Lubricant",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 11,
+      "name": "Syafiq",
+      "gift": "BINATANG",
+      "isWorst": false,
+      "hasWon": false
+    },
+    {
+      "id": 12,
+      "name": "Dapin",
+      "gift": "kostum maid",
+      "isWorst": false,
+      "hasWon": false
+    }
+  ],
+  "gameState": {
+    "shuffled": true,
+    "worstGiftId": null
+  }
+}
